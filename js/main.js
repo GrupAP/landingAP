@@ -1,5 +1,25 @@
 const menuBtn = document.getElementById("menu-btn");
 const mobileMenu = document.getElementById("mobile-menu");
+const themeToggle = document.getElementById("theme-toggle");
+const themeIconMoon = document.getElementById("theme-icon-moon");
+const themeIconSun = document.getElementById("theme-icon-sun");
+
+function setTheme(isDark) {
+  document.documentElement.classList.toggle("dark", isDark);
+  localStorage.setItem("theme", isDark ? "dark" : "light");
+  themeToggle.setAttribute("aria-pressed", String(isDark));
+  themeToggle.setAttribute("aria-label", isDark ? "Cambiar a modo claro" : "Cambiar a modo oscuro");
+  themeIconMoon.classList.toggle("hidden", isDark);
+  themeIconSun.classList.toggle("hidden", !isDark);
+}
+
+const savedTheme = localStorage.getItem("theme");
+const prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+setTheme(savedTheme ? savedTheme === "dark" : prefersDark);
+
+themeToggle.addEventListener("click", () => {
+  setTheme(!document.documentElement.classList.contains("dark"));
+});
 
 menuBtn.addEventListener("click", () => {
   mobileMenu.classList.toggle("hidden");
