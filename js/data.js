@@ -19,6 +19,7 @@ window.GRUPAP = {
   // resultado: "primero" | "segundo" | "tercero" | "top3" | "destacada" | "finalistas" | "participantes"
   // repo: link al repositorio de la solución · noticia: link a LinkedIn o nota de prensa
   // fecha: "AAAA" o "AAAA-MM"
+  // portada: foto principal del reto · fotos: el resto (van a la galería) · nombres de archivo dentro de img/eventos/<carpeta>/, ej. ["1.webp", "2.webp"]
   participaciones: [
     {
       "evento": "NASA Space Apps Challenge Guayaquil",
@@ -31,7 +32,10 @@ window.GRUPAP = {
       "metrica": "2.º lugar",
       "metricaTexto": "Podio consecutivo en la NASA",
       "repo": "https://github.com/AngelPila/rooti",
-      "noticia": "https://www.instagram.com/p/Df-jbYwI-Di/?img_index=1"
+      "noticia": "https://www.instagram.com/p/Df-jbYwI-Di/?img_index=1",
+      "carpeta": "nasa-space-apps-2026",
+      "portada": "portada.webp",
+      "fotos": ["1.webp", "2.webp"]
     },
     {
       "evento": "ICPC Ecuador / Maratón Regional",
@@ -43,7 +47,10 @@ window.GRUPAP = {
       "metrica": "Top 3",
       "metricaTexto": "Programación competitiva",
       "repo": "",
-      "noticia": "https://www.elcomercio.com/tecnologia/competencia-programacion-icpc-ecuador-espol-inteligencia-artificial/#:~:text=Bronce%3A%20sin%20material%20impreso%20y%20con%20ocho%20intentos"
+      "noticia": "https://www.elcomercio.com/tecnologia/competencia-programacion-icpc-ecuador-espol-inteligencia-artificial/#:~:text=Bronce%3A%20sin%20material%20impreso%20y%20con%20ocho%20intentos",
+      "carpeta": "icpc-2026",
+      "portada": "portada.webp",
+      "fotos": ["1.webp"]
     },
     {
       "evento": "HackIAthon Guayaquil",
@@ -55,7 +62,10 @@ window.GRUPAP = {
       "metrica": "2.º lugar",
       "metricaTexto": "3.ª edición · IA",
       "repo": "https://github.com/SebasB76/Argly",
-      "noticia": "https://www.instagram.com/p/DZur7twFli9/?img_index=1"
+      "noticia": "https://www.instagram.com/p/DZur7twFli9/?img_index=1",
+      "carpeta": "hackiathon-2026",
+      "portada": "portada.webp",
+      "fotos": ["1.webp"]
     },
     {
       "evento": "Hackatón AgroFuturo",
@@ -68,7 +78,10 @@ window.GRUPAP = {
       "metrica": "1.er lugar",
       "metricaTexto": "Como equipo Waqi",
       "repo": "https://github.com/AngelPila/WAQI",
-      "noticia": "https://www.espol.edu.ec/es/noticias/estudiantes-espol-sector-cacaotero-hackaton-agro-futuro"
+      "noticia": "https://www.espol.edu.ec/es/noticias/estudiantes-espol-sector-cacaotero-hackaton-agro-futuro",
+      "carpeta": "agrofuturo-2025",
+      "portada": "portada.webp",
+      "fotos": ["1.webp", "2.webp", "3.webp", "4.webp", "5.webp"]
     },
     {
       "evento": "NASA Space Apps Challenge Guayaquil",
@@ -81,7 +94,10 @@ window.GRUPAP = {
       "metrica": "1.er lugar",
       "metricaTexto": "Sede Guayaquil",
       "repo": "https://github.com/AngelPila/terra-watch-live",
-      "noticia": "https://www.instagram.com/p/DPnKl9KjG8y/?img_index=1"
+      "noticia": "https://www.instagram.com/p/DPnKl9KjG8y/?img_index=1",
+      "carpeta": "nasa-space-apps-2025",
+      "portada": "portada.webp",
+      "fotos": ["1.webp", "2.webp", "3.webp", "4.webp"]
     },
     {
       "evento": "SpaceHACK for Sustainability",
@@ -93,7 +109,10 @@ window.GRUPAP = {
       "metrica": "2.º lugar",
       "metricaTexto": "Sostenibilidad",
       "repo": "",
-      "noticia": ""
+      "noticia": "",
+      "carpeta": "spacehack-2025",
+      "portada": "",
+      "fotos": []
     },
   ],
 
@@ -117,6 +136,7 @@ window.GRUPAP = {
 
   galeria: [
     { src: "img/grupAP.jpeg", alt: "El equipo GrupAP" },
+    ...Array.from({ length: 14 }, (_, i) => ({ src: `img/eventos/evidencia/${i + 1}.webp`, alt: "GrupAP en competencia" })),
   ],
 
   contacto: {

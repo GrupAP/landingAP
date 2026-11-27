@@ -53,11 +53,12 @@
     $("timeline").innerHTML = lista
       .map(
         (x, i) => `
-      <li class="mission reveal">
+      <li class="mission reveal${x.portada ? " mission--foto" : ""}">
         <div class="mission__meta mono">
           <span>MISIÓN ${String(lista.length - i).padStart(2, "0")}</span>
           <span>${fecha(x.fecha)}</span>
         </div>
+        ${x.portada ? `<img class="mission__img" src="img/eventos/${esc(x.carpeta)}/${esc(x.portada)}" alt="${esc(x.evento)} ${esc(x.fecha)}" loading="lazy" />` : ""}
         <div class="mission__body">
           <p class="mono mission__type">// ${esc(x.tipo)}</p>
           <h3>${esc(x.evento)}</h3>
@@ -84,7 +85,8 @@
     .filter((x) => x.destacado)
     .map(
       (x, i) => `
-    <article class="logro reveal">
+    <article class="logro reveal${x.portada ? " logro--foto" : ""}">
+      ${x.portada ? `<img class="logro__bg" src="img/eventos/${esc(x.carpeta)}/${esc(x.portada)}" alt="" loading="lazy" />` : ""}
       <span class="logro__num mono">${String(i + 1).padStart(2, "0")}</span>
       <p class="logro__metric">${esc(x.metrica)}</p>
       <p class="mono logro__mtext">${esc(x.metricaTexto)}</p>
@@ -145,7 +147,10 @@
   $("stack").innerHTML = items + items;
 
   // Galería
-  $("gallery").innerHTML = D.galeria
+  const fotosEventos = p.flatMap((x) =>
+    (x.fotos || []).map((f) => ({ src: `img/eventos/${x.carpeta}/${f}`, alt: `${x.evento} ${x.fecha}` }))
+  );
+  $("gallery").innerHTML = [...D.galeria, ...fotosEventos]
     .map((g, i) => `<figure class="reveal g${i % 5}"><img src="${esc(g.src)}" alt="${esc(g.alt)}" loading="lazy" /></figure>`)
     .join("");
 
