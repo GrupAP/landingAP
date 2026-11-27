@@ -152,9 +152,17 @@ h3 { font-size: 1.35rem; }
   border: 2px solid currentColor; transform: rotate(-6deg); white-space: nowrap;
   mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='40'%3E%3Cfilter id='r'%3E%3CfeTurbulence baseFrequency='.7' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.2 1.6'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23r)'/%3E%3C/svg%3E");
 }
-.stamp--ganadores { color: var(--accent); }
-.stamp--finalistas { color: var(--glow); opacity: .85; }
+.stamp--primero { color: var(--accent); }
+.stamp--segundo, .stamp--tercero, .stamp--top3 { color: var(--glow); opacity: .85; }
+.stamp--finalistas, .stamp--destacada { color: var(--muted); }
 .stamp--participantes { color: var(--muted); }
+
+/* Enlaces (repo / noticia) */
+.links { display: flex; gap: .6rem; margin-top: 1.2rem; }
+.link-icon { display: grid; place-items: center; width: 2.4rem; height: 2.4rem; border: 1px solid var(--line); color: var(--text); transition: .2s; }
+.link-icon svg { width: 1.1rem; height: 1.1rem; }
+a.link-icon:hover { border-color: var(--accent); color: var(--accent); transform: translateY(-2px); }
+.link-icon--empty { color: var(--line); border-style: dashed; cursor: help; }
 
 /* Logros */
 .logros { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1px; background: var(--line); border: 1px solid var(--line); }
