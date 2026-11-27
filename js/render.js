@@ -58,7 +58,7 @@
           <span>MISIÓN ${String(lista.length - i).padStart(2, "0")}</span>
           <span>${fecha(x.fecha)}</span>
         </div>
-        ${x.portada ? `<img class="mission__img" src="img/eventos/${esc(x.carpeta)}/${esc(x.portada)}" alt="${esc(x.evento)} ${esc(x.fecha)}" loading="lazy" />` : ""}
+        ${x.portada ? `<img class="mission__img" src="img/eventos/${esc(x.carpeta)}/${esc(x.portada)}" style="object-position:${esc(x.portadaPos || "center")}" alt="${esc(x.evento)} ${esc(x.fecha)}" loading="lazy" />` : ""}
         <div class="mission__body">
           <p class="mono mission__type">// ${esc(x.tipo)}</p>
           <h3>${esc(x.evento)}</h3>
@@ -83,10 +83,11 @@
   // Logros destacados
   $("logros").innerHTML = p
     .filter((x) => x.destacado)
+    .sort((a, b) => a.destacado - b.destacado)
     .map(
       (x, i) => `
     <article class="logro reveal${x.portada ? " logro--foto" : ""}">
-      ${x.portada ? `<img class="logro__bg" src="img/eventos/${esc(x.carpeta)}/${esc(x.portada)}" alt="" loading="lazy" />` : ""}
+      ${x.portada ? `<img class="logro__bg" src="img/eventos/${esc(x.carpeta)}/${esc(x.portada)}" style="object-position:${esc(x.portadaPos || "center")}" alt="" loading="lazy" />` : ""}
       <span class="logro__num mono">${String(i + 1).padStart(2, "0")}</span>
       <p class="logro__metric">${esc(x.metrica)}</p>
       <p class="mono logro__mtext">${esc(x.metricaTexto)}</p>
@@ -131,7 +132,7 @@
         </div>
         <div class="badge__back">
           <p class="mono">ESPECIALIDAD</p>
-          <p class="badge__spec">${esc(m.especialidad)}</p>
+          <p class="badge__spec">${m.especialidad.split("·").map((x) => `<span>${esc(x.trim())}</span>`).join("")}</p>
           <div class="mono badge__links">
             ${m.github ? `<a href="${esc(m.github)}" target="_blank" rel="noopener">GitHub ↗</a>` : ""}
             ${m.linkedin ? `<a href="${esc(m.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>` : ""}

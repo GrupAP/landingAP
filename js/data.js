@@ -19,7 +19,8 @@ window.GRUPAP = {
   // resultado: "primero" | "segundo" | "tercero" | "top3" | "destacada" | "finalistas" | "participantes"
   // repo: link al repositorio de la solución · noticia: link a LinkedIn o nota de prensa
   // fecha: "AAAA" o "AAAA-MM"
-  // portada: foto principal del reto · fotos: el resto (van a la galería) · nombres de archivo dentro de img/eventos/<carpeta>/, ej. ["1.webp", "2.webp"]
+  // destacado: 1, 2, 3 = aparece en "Los que nos definen" (1 = cuadro grande)
+  // portada: foto principal del reto · portadaPos: encuadre, ej. "center 25%" (sube) o "center 75%" (baja) · fotos: el resto (van a la galería) · nombres de archivo dentro de img/eventos/<carpeta>/, ej. ["1.webp", "2.webp"]
   participaciones: [
     {
       "evento": "NASA Space Apps Challenge Guayaquil",
@@ -28,7 +29,6 @@ window.GRUPAP = {
       "resultado": "segundo",
       "rol": "Agente de voz, vista 3D del terreno y despliegue",
       "resumen": "Segundo puesto consecutivo en el podio del hackatón internacional de la NASA, desarrollando una solución tecnológica de alto impacto en tiempo récord.",
-      "destacado": true,
       "metrica": "2.º lugar",
       "metricaTexto": "Podio consecutivo en la NASA",
       "repo": "https://github.com/AngelPila/rooti",
@@ -42,7 +42,7 @@ window.GRUPAP = {
       "fecha": "2026",
       "tipo": "concurso",
       "resultado": "top3",
-      "rol": "POR DEFINIR",
+      "rol": "Análisis de algoritmos",
       "resumen": "Representación de la ESPOL en la competencia de programación competitiva más importante a nivel universitario, destacados en medios nacionales como El Comercio por su rendimiento bajo presión.",
       "metrica": "Top 3",
       "metricaTexto": "Programación competitiva",
@@ -54,6 +54,7 @@ window.GRUPAP = {
     },
     {
       "evento": "HackIAthon Guayaquil",
+      "destacado": 3,
       "fecha": "2026",
       "tipo": "hackaton",
       "resultado": "segundo",
@@ -76,36 +77,37 @@ window.GRUPAP = {
       "resumen": "Ganadores del track Gobierno Digital con Govly, una plataforma web y móvil que reúne la información de los trámites públicos de Ecuador.",
       "metrica": "1.er lugar",
       "metricaTexto": "Track Gobierno Digital",
-      "repo": "",
-      "noticia": "",
+      "repo": "https://github.com/AngelPila/innovailab",
+      "noticia": "https://www.linkedin.com/feed/update/urn:li:activity:7471729045429440512/",
       "carpeta": "innovailab-2026",
-      "portada": "",
+      "portada": "portada.webp",
       "fotos": []
     },
     {
       "evento": "Hackatón AgroFuturo",
+      "destacado": 2,
       "fecha": "2025",
       "tipo": "hackaton",
       "resultado": "primero",
       "rol": "App móvil en React Native",
       "resumen": "Ganadores (compitiendo bajo el nombre Waqi) con una aplicación móvil para conectar agricultores, compradores e inversionistas, evaluando riesgos crediticios y tendencias del mercado agrícola.",
-      "destacado": true,
       "metrica": "1.er lugar",
       "metricaTexto": "Como equipo Waqi",
       "repo": "https://github.com/AngelPila/WAQI",
       "noticia": "https://www.espol.edu.ec/es/noticias/estudiantes-espol-sector-cacaotero-hackaton-agro-futuro",
       "carpeta": "agrofuturo-2025",
+      "portadaPos": "center 25%",
       "portada": "portada.webp",
       "fotos": ["1.webp", "2.webp", "3.webp", "4.webp", "5.webp"]
     },
     {
       "evento": "NASA Space Apps Challenge Guayaquil",
+      "destacado": 1,
       "fecha": "2025",
       "tipo": "hackaton",
       "resultado": "primero",
       "rol": "Modelo de ML + plataforma web en React",
       "resumen": "Primer lugar en la sede Guayaquil con una plataforma de visualización de calidad del aire integrada con APIs ambientales en tiempo real.",
-      "destacado": true,
       "metrica": "1.er lugar",
       "metricaTexto": "Sede Guayaquil",
       "repo": "https://github.com/AngelPila/terra-watch-live",
@@ -119,14 +121,14 @@ window.GRUPAP = {
       "fecha": "2025",
       "tipo": "hackaton",
       "resultado": "segundo",
-      "rol": "POR DEFINIR",
-      "resumen": "Segundo puesto desarrollando una propuesta tecnológica orientada a la sostenibilidad y el impacto ambiental.",
+      "rol": "Análisis de datos geoespaciales y mapas",
+      "resumen": "Reto Culture at the heart of sustainable cities: analizamos la relación entre sitios culturales y turismo en Toronto, Nueva York y París, identificando con mapas y datos las zonas culturales y los \"desiertos culturales\".",
       "metrica": "2.º lugar",
-      "metricaTexto": "Sostenibilidad",
+      "metricaTexto": "Ciudades sostenibles",
       "repo": "",
-      "noticia": "",
+      "noticia": "https://www.i3lab.org/noticias/2025/3/26/space-hack-2025-innovacin-y-tecnologa-para-un-futuro-sostenible#:~:text=Team%2030%20%2D%20Culture%20at%20the%20heart%20of%20sustainable%20cities%3A",
       "carpeta": "spacehack-2025",
-      "portada": "",
+      "portada": "portada.webp",
       "fotos": []
     },
   ],
