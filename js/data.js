@@ -26,7 +26,7 @@ window.GRUPAP = {
       "fecha": "2026",
       "tipo": "hackaton",
       "resultado": "segundo",
-      "rol": "POR DEFINIR",
+      "rol": "Agente de voz, vista 3D del terreno y despliegue",
       "resumen": "Segundo puesto consecutivo en el podio del hackatón internacional de la NASA, desarrollando una solución tecnológica de alto impacto en tiempo récord.",
       "destacado": true,
       "metrica": "2.º lugar",
@@ -57,7 +57,7 @@ window.GRUPAP = {
       "fecha": "2026",
       "tipo": "hackaton",
       "resultado": "segundo",
-      "rol": "POR DEFINIR",
+      "rol": "Reglas, ML y grafos + agente LLM",
       "resumen": "Segundo puesto en la tercera edición del hackatón enfocado en inteligencia artificial, diseñando y prototipando una solución aplicada en menos de 48 horas.",
       "metrica": "2.º lugar",
       "metricaTexto": "3.ª edición · IA",
@@ -68,11 +68,26 @@ window.GRUPAP = {
       "fotos": ["1.webp"]
     },
     {
+      "evento": "InnovAILab",
+      "fecha": "2026",
+      "tipo": "hackaton",
+      "resultado": "primero",
+      "rol": "Plataforma web y móvil",
+      "resumen": "Ganadores del track Gobierno Digital con Govly, una plataforma web y móvil que reúne la información de los trámites públicos de Ecuador.",
+      "metrica": "1.er lugar",
+      "metricaTexto": "Track Gobierno Digital",
+      "repo": "",
+      "noticia": "",
+      "carpeta": "innovailab-2026",
+      "portada": "",
+      "fotos": []
+    },
+    {
       "evento": "Hackatón AgroFuturo",
       "fecha": "2025",
       "tipo": "hackaton",
       "resultado": "primero",
-      "rol": "POR DEFINIR",
+      "rol": "App móvil en React Native",
       "resumen": "Ganadores (compitiendo bajo el nombre Waqi) con una aplicación móvil para conectar agricultores, compradores e inversionistas, evaluando riesgos crediticios y tendencias del mercado agrícola.",
       "destacado": true,
       "metrica": "1.er lugar",
@@ -88,7 +103,7 @@ window.GRUPAP = {
       "fecha": "2025",
       "tipo": "hackaton",
       "resultado": "primero",
-      "rol": "POR DEFINIR",
+      "rol": "Modelo de ML + plataforma web en React",
       "resumen": "Primer lugar en la sede Guayaquil con una plataforma de visualización de calidad del aire integrada con APIs ambientales en tiempo real.",
       "destacado": true,
       "metrica": "1.er lugar",
@@ -117,22 +132,22 @@ window.GRUPAP = {
   ],
 
   fortalezas: [
-    { titulo: "Prototipado veloz", nivel: 95, texto: "De idea a demo funcional en menos de 24 horas." },
-    { titulo: "Full-stack real", nivel: 90, texto: "Frontend, backend y despliegue sin depender de nadie." },
-    { titulo: "Pitch que convence", nivel: 88, texto: "Contamos el problema antes que la tecnología." },
-    { titulo: "Diseño con criterio", nivel: 82, texto: "Interfaces que se entienden sin explicarlas." },
-    { titulo: "Datos e IA", nivel: 78, texto: "Modelos útiles, no solo demostraciones." },
+    { titulo: "Agentes de IA y LLMs", nivel: 95, texto: "Agentes con tool calling, MCP y memoria, corriendo en producción." },
+    { titulo: "Prototipado veloz", nivel: 92, texto: "Rooti: agente de voz, vista 3D y despliegue en 18 horas." },
+    { titulo: "Ciencia de datos y ML", nivel: 88, texto: "Modelos predictivos servidos por API, como AirMap." },
+    { titulo: "Full-stack web y móvil", nivel: 88, texto: "React, React Native, Node.js y Python de punta a punta." },
+    { titulo: "Automatización y operación", nivel: 80, texto: "Scripts, pipelines y diagnóstico de sistemas en producción." },
   ],
 
   // foto: ruta local (ej. "img/team/angel.jpg") · posicion: encuadre, ej. "center 30%" (más arriba) o "center 85%" (más abajo) · zoom: acercar, ej. 1.5
   integrantes: [
-    { nombre: "Angel Pilataxi", rol: "Líder", especialidad: "POR DEFINIR", foto: "img/team/angel.webp", github: "https://github.com/AngelPila", linkedin: "https://www.linkedin.com/in/angel-pilataxi-96343630b/" },
-    { nombre: "Sebastian Barco", rol: "POR DEFINIR", especialidad: "POR DEFINIR", foto: "https://github.com/SebasB76.png?size=400", posicion: "center 100%", zoom: 1.8, github: "https://github.com/SebasB76", linkedin: "https://www.linkedin.com/in/sebastianbarco/" },
-    { nombre: "Carlos López", rol: "POR DEFINIR", especialidad: "POR DEFINIR", foto: "img/team/carlos.webp", github: "https://github.com/Caluloper", linkedin: "https://www.linkedin.com/in/carlos-l%C3%B3pez-p%C3%A9rez-3286b8333/" },
-    { nombre: "Benjamin Cedeño", rol: "POR DEFINIR", especialidad: "POR DEFINIR", foto: "https://github.com/ibcg04.png?size=400", github: "https://github.com/ibcg04", linkedin: "https://www.linkedin.com/in/ivancedenog/" },
+    { nombre: "Angel Pilataxi", rol: "Líder · Datos e IA", especialidad: "Ciencia de datos · Machine Learning · IA aplicada", foto: "img/team/angel.webp", github: "https://github.com/AngelPila", linkedin: "https://www.linkedin.com/in/angel-pilataxi-96343630b/" },
+    { nombre: "Sebastian Barco", rol: "Ingeniero de IA", especialidad: "Agentes LLM · Full-stack · Despliegue", foto: "https://github.com/SebasB76.png?size=400", posicion: "center 100%", zoom: 1.8, github: "https://github.com/SebasB76", linkedin: "https://www.linkedin.com/in/sebastianbarco/" },
+    { nombre: "Carlos López", rol: "Desarrollo Web", especialidad: "React · Apps Android · Visualización de datos", foto: "img/team/carlos.webp", github: "https://github.com/Caluloper", linkedin: "https://www.linkedin.com/in/carlos-l%C3%B3pez-p%C3%A9rez-3286b8333/" },
+    { nombre: "Benjamin Cedeño", rol: "Frontend y Automatización", especialidad: "React Native · Python/PowerShell · Sistemas", foto: "https://github.com/ibcg04.png?size=400", github: "https://github.com/ibcg04", linkedin: "https://www.linkedin.com/in/ivancedenog/" },
   ],
 
-  stack: ["JavaScript", "TypeScript", "React", "Node.js", "Python", "Firebase", "PostgreSQL", "Figma", "Docker", "Git"],
+  stack: ["Python", "TypeScript", "React", "React Native", "Node.js", "FastAPI", "Flask", "PostgreSQL", "Supabase", "MongoDB", "Pandas", "Scikit-learn", "Claude API", "MCP", "Docker", "Git"],
 
   galeria: [
     { src: "img/grupAP.jpeg", alt: "El equipo GrupAP" },
