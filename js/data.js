@@ -105,11 +105,12 @@ window.GRUPAP = {
     { titulo: "Datos e IA", nivel: 78, texto: "Modelos útiles, no solo demostraciones." },
   ],
 
+  // foto: ruta local (ej. "img/team/angel.jpg") · posicion: encuadre, ej. "center 30%" (más arriba) o "center 85%" (más abajo) · zoom: acercar, ej. 1.5
   integrantes: [
-    { nombre: "Integrante 1", rol: "Líder técnico", especialidad: "Backend · Arquitectura", foto: "", github: "#", linkedin: "#" },
-    { nombre: "Integrante 2", rol: "Frontend", especialidad: "UI · Animación", foto: "", github: "#", linkedin: "#" },
-    { nombre: "Integrante 3", rol: "Producto", especialidad: "Pitch · UX", foto: "", github: "#", linkedin: "#" },
-    { nombre: "Integrante 4", rol: "Datos", especialidad: "ML · Python", foto: "", github: "#", linkedin: "#" },
+    { nombre: "Angel Pilataxi", rol: "Líder", especialidad: "POR DEFINIR", foto: "img/team/angel.webp", github: "https://github.com/AngelPila", linkedin: "https://www.linkedin.com/in/angel-pilataxi-96343630b/" },
+    { nombre: "Sebastian Barco", rol: "POR DEFINIR", especialidad: "POR DEFINIR", foto: "https://github.com/SebasB76.png?size=400", posicion: "center 100%", zoom: 1.8, github: "https://github.com/SebasB76", linkedin: "https://www.linkedin.com/in/sebastianbarco/" },
+    { nombre: "Carlos López", rol: "POR DEFINIR", especialidad: "POR DEFINIR", foto: "img/team/carlos.webp", github: "https://github.com/Caluloper", linkedin: "https://www.linkedin.com/in/carlos-l%C3%B3pez-p%C3%A9rez-3286b8333/" },
+    { nombre: "Benjamin Cedeño", rol: "POR DEFINIR", especialidad: "POR DEFINIR", foto: "https://github.com/ibcg04.png?size=400", github: "https://github.com/ibcg04", linkedin: "https://www.linkedin.com/in/ivancedenog/" },
   ],
 
   stack: ["JavaScript", "TypeScript", "React", "Node.js", "Python", "Firebase", "PostgreSQL", "Figma", "Docker", "Git"],

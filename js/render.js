@@ -122,7 +122,7 @@
         <div class="badge__front">
           <p class="mono badge__id">ID-${String(i + 1).padStart(3, "0")}</p>
           <div class="badge__photo">${
-            m.foto ? `<img src="${esc(m.foto)}" alt="${esc(m.nombre)}" loading="lazy" />` : `<span>${esc(iniciales(m.nombre))}</span>`
+            m.foto ? `<img src="${esc(m.foto)}" alt="${esc(m.nombre)}" loading="lazy" style="object-position:${esc(m.posicion || "center")};transform:scale(${+m.zoom || 1});transform-origin:${esc(m.posicion || "center")}" />` : `<span>${esc(iniciales(m.nombre))}</span>`
           }</div>
           <h3>${esc(m.nombre)}</h3>
           <p class="mono accent">${esc(m.rol)}</p>
@@ -131,8 +131,8 @@
           <p class="mono">ESPECIALIDAD</p>
           <p class="badge__spec">${esc(m.especialidad)}</p>
           <div class="mono badge__links">
-            <a href="${esc(m.github)}" target="_blank" rel="noopener">GitHub ↗</a>
-            <a href="${esc(m.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>
+            ${m.github ? `<a href="${esc(m.github)}" target="_blank" rel="noopener">GitHub ↗</a>` : ""}
+            ${m.linkedin ? `<a href="${esc(m.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>` : ""}
           </div>
         </div>
       </div>
