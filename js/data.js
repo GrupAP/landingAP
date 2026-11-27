@@ -144,9 +144,9 @@ window.GRUPAP = {
   // foto: ruta local (ej. "img/team/angel.jpg") · posicion: encuadre, ej. "center 30%" (más arriba) o "center 85%" (más abajo) · zoom: acercar, ej. 1.5
   integrantes: [
     { nombre: "Angel Pilataxi", rol: "Líder · Datos e IA", especialidad: "Ciencia de datos · Machine Learning · IA aplicada", foto: "img/team/angel.webp", github: "https://github.com/AngelPila", linkedin: "https://www.linkedin.com/in/angel-pilataxi-96343630b/" },
-    { nombre: "Sebastian Barco", rol: "Ingeniero de IA", especialidad: "Agentes LLM · Full-stack · Despliegue", foto: "https://github.com/SebasB76.png?size=400", posicion: "center 100%", zoom: 1.8, github: "https://github.com/SebasB76", linkedin: "https://www.linkedin.com/in/sebastianbarco/" },
+    { nombre: "Sebastian Barco", rol: "Ingeniero de IA", especialidad: "Agentes LLM · Full-stack · Despliegue", foto: "img/team/sebastian.webp", posicion: "center 100%", zoom: 1.8, github: "https://github.com/SebasB76", linkedin: "https://www.linkedin.com/in/sebastianbarco/" },
     { nombre: "Carlos López", rol: "Desarrollo Web", especialidad: "React · Apps Android · Visualización de datos", foto: "img/team/carlos.webp", github: "https://github.com/Caluloper", linkedin: "https://www.linkedin.com/in/carlos-l%C3%B3pez-p%C3%A9rez-3286b8333/" },
-    { nombre: "Benjamin Cedeño", rol: "Frontend y Automatización", especialidad: "React Native · Python/PowerShell · Sistemas", foto: "https://github.com/ibcg04.png?size=400", github: "https://github.com/ibcg04", linkedin: "https://www.linkedin.com/in/ivancedenog/" },
+    { nombre: "Benjamin Cedeño", rol: "Frontend y Automatización", especialidad: "React Native · Python/PowerShell · Sistemas", foto: "img/team/benjamin.webp", github: "https://github.com/ibcg04", linkedin: "https://www.linkedin.com/in/ivancedenog/" },
   ],
 
   stack: ["Python", "TypeScript", "React", "React Native", "Node.js", "FastAPI", "Flask", "PostgreSQL", "Supabase", "MongoDB", "Pandas", "Scikit-learn", "Claude API", "MCP", "Docker", "Git"],
