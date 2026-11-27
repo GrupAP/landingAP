@@ -16,13 +16,13 @@
   --maxw: clamp(1240px, 72vw, 1600px);
 }
 [data-theme="light"] {
-  --bg: #f8fafc;
-  --surface: #f1f5f9;
-  --line: #cbd5e1;
-  --muted: #475569;
-  --text: #020617;
+  --bg: #e9efec;
+  --surface: #dde6e1;
+  --line: #b9c7c0;
+  --muted: #3f5249;
+  --text: #0b1f17;
   --accent: #047857;
-  --glow: #059669;
+  --glow: #065f46;
 }
 
 /* ===== Base ===== */
@@ -239,6 +239,20 @@ a.link-icon:hover { border-color: var(--accent); color: var(--accent); transform
 .cta__links a:hover { text-decoration: underline; }
 
 .footer { display: flex; justify-content: space-between; gap: 1rem; padding-top: 2rem; padding-bottom: 2rem; color: var(--muted); }
+
+/* ===== Modo claro: fotos a color y contraste AA ===== */
+[data-theme="light"] .mission__img,
+[data-theme="light"] .badge__photo img,
+[data-theme="light"] .gallery img { filter: saturate(.85) contrast(1.02); }
+[data-theme="light"] .logro__bg { filter: saturate(.7); opacity: .3; }
+[data-theme="light"] .hero__photo img { filter: grayscale(.4) contrast(1.05); }
+[data-theme="light"] .hero__photo::after { opacity: .3; }
+[data-theme="light"] .btn:not(.btn--ghost),
+[data-theme="light"] .cta { color: #f8fafc; }
+[data-theme="light"] .btn:not(.btn--ghost):hover { background: #065f46; }
+[data-theme="light"] .stamp--segundo,
+[data-theme="light"] .stamp--tercero,
+[data-theme="light"] .stamp--top3 { opacity: 1; }
 
 /* ===== Reveal ===== */
 .reveal { opacity: 0; transform: translateY(24px); transition: opacity .8s, transform .8s cubic-bezier(.2,.8,.2,1); }
