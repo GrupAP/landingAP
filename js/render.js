@@ -159,7 +159,7 @@
   const c = D.contacto;
   $("ctaMail").textContent = c.correo;
   $("ctaMail").href = `mailto:${c.correo}`;
-  $("ctaLinks").innerHTML = ["instagram", "github", "linkedin"]
+  $("ctaLinks").innerHTML = ["instagram", "github", "linkedin"].filter((k) => c[k] && c[k] !== "#")
     .map((k) => `<a href="${esc(c[k])}" target="_blank" rel="noopener">${k.toUpperCase()} ↗</a>`)
     .join("");
   $("year").textContent = new Date().getFullYear();

@@ -157,9 +157,9 @@ window.GRUPAP = {
   ],
 
   contacto: {
-    correo: "grupap@ejemplo.com",
-    instagram: "#",
-    github: "#",
-    linkedin: "#",
+    correo: "grupap2024@gmail.com",
+    instagram: "https://www.instagram.com/grupap.ec/",
+    github: "https://github.com/GrupAP",
+    linkedin: "",
   },
 };
