@@ -65,6 +65,7 @@ window.GRUPAP = {
       "repo": "https://github.com/SebasB76/Argly",
       "noticia": "https://www.instagram.com/p/DZur7twFli9/?img_index=1",
       "carpeta": "hackiathon-2026",
+      "portadaPos": "center 78%",
       "portada": "portada.webp",
       "fotos": ["1.webp"]
     },
