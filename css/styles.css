@@ -75,7 +75,7 @@ h3 { font-size: 1.35rem; }
 }
 .nav--solid { background: color-mix(in srgb, var(--bg) 85%, transparent); backdrop-filter: blur(10px); border-color: var(--line); }
 .nav__logo { font-size: 1.1rem; font-weight: 600; letter-spacing: .15em; }
-.nav__links { display: flex; gap: 2rem; font: 500 .75rem var(--f-mono); letter-spacing: .1em; text-transform: uppercase; }
+.nav__links { display: flex; gap: clamp(.75rem, 4vw - 1.1rem, 2rem); font: 500 .75rem var(--f-mono); letter-spacing: .1em; text-transform: uppercase; }
 .nav__links a { color: var(--muted); transition: color .2s; }
 .nav__links a:hover { color: var(--accent); }
 .nav__actions { display: flex; gap: .6rem; align-items: center; }
@@ -184,6 +184,14 @@ a.link-icon:hover { border-color: var(--accent); color: var(--accent); transform
 .logro p:not(.mono):not(.logro__metric) { color: var(--muted); }
 .logro .stamp { position: absolute; top: 1.4rem; right: 1.5rem; }
 
+.projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1px; background: var(--line); border: 1px solid var(--line); }
+.project { display: flex; flex-direction: column; align-items: flex-start; padding: 2.5rem 2rem; background: var(--bg); }
+.project__status { display: flex; align-items: center; gap: .6rem; color: var(--muted); }
+.project__status::before { content: ""; width: .5rem; height: .5rem; background: var(--accent); }
+.project h3 { margin: 2.5rem 0 1rem; font-size: clamp(2.2rem, 4.5vw, 3.6rem); letter-spacing: -0.04em; }
+.project__pitch { max-width: 38ch; margin-bottom: 2rem; color: var(--muted); font-size: 1.1rem; }
+.project .btn { margin-top: auto; }
+
 /* Fortalezas */
 .split { display: grid; grid-template-columns: 1fr 1.3fr; gap: 4rem; }
 .sticky { position: sticky; top: 7rem; align-self: start; }
@@ -286,6 +294,7 @@ a.link-icon:hover { border-color: var(--accent); color: var(--accent); transform
   .gallery { columns: 2; }
   .footer { flex-direction: column; }
   .team { grid-template-columns: 1fr; }
+  .projects { grid-template-columns: 1fr; }
   .badge { height: 440px; }
 }
 

@@ -134,6 +134,13 @@ window.GRUPAP = {
     },
   ],
 
+  proyectos: [
+    { nombre: "JamAP", frase: "Bolsas de comida sobrante de panaderías y cafés a un tercio del precio.", estado: "Piloto, aún sin locales", enlace: "https://jamap.grupap.ec" },
+    { nombre: "PeleAP", frase: "Pelea 1v1 con tu cuerpo como una de las 12 leyendas del Ecuador.", estado: "Jugable", enlace: "https://grupap.github.io/pelea/" },
+    { nombre: "Rooti", frase: "De cero a 2.º lugar en NASA Space Apps en 18 horas.", estado: "Demo", enlace: "https://rooti.taws.espol.edu.ec/?lang=es" },
+    { nombre: "BombTaws", frase: "Duelo por desactivar una bomba resolviendo Python, SQL y POO.", estado: "Modo práctica", enlace: "https://bombtaws.vercel.app" },
+  ],
+
   fortalezas: [
     { titulo: "Agentes de IA y LLMs", nivel: 95, texto: "Agentes con tool calling, MCP y memoria, corriendo en producción." },
     { titulo: "Prototipado veloz", nivel: 92, texto: "Rooti: agente de voz, vista 3D y despliegue en 18 horas." },

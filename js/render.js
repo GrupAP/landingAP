@@ -99,6 +99,18 @@
     )
     .join("");
 
+  $("projects").innerHTML = D.proyectos
+    .map(
+      (x) => `
+    <article class="project reveal">
+      <p class="mono project__status">${esc(x.estado)}</p>
+      <h3>${esc(x.nombre)}</h3>
+      <p class="project__pitch">${esc(x.frase)}</p>
+      <a class="btn" href="${esc(x.enlace)}" target="_blank" rel="noopener" aria-label="Abrir ${esc(x.nombre)}">Abrir ↗</a>
+    </article>`
+    )
+    .join("");
+
   // Fortalezas
   $("skills").innerHTML = D.fortalezas
     .map(
